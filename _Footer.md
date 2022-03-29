@@ -1,1 +1,1 @@
-Santiago Alexander Giraldo- Estudiante ingeniería de sistemas- Dirigido por: María José Fonseca
+Santiago Alexander Giraldo- Estudiante ingeniería de sistemas- Dirigido por: Giovany Briceño
