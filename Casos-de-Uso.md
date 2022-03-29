@@ -17,7 +17,7 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4.Validar que sea mayor de edad|
+| | 4.Validar la edad del usuario|
 | | 5. Validar que se genere la tarjeta de crédito|
 | | 6. Validar la fecha de creación|
 | | 7. Validar la cantidad de cupo disponible en la tarjeta |
