@@ -6,4 +6,4 @@ La aplicación es versión Stand-alone que gestiona los datos del usuario genera
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| Base de datos |SqLite|
+
