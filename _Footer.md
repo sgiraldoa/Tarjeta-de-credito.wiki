@@ -1,1 +1,1 @@
-Santiago Alexander Giraldo- Estudiante ingeniería de sistemas- Dirigido por: Giovany Briceño
+Santiago Alexander Giraldo- Estudiante ingeniería de sistemas- Dirigido por: Giovanny Briceño
