@@ -9,7 +9,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Autor | Santiago - 26/03/2022 |
-| Mockup| ![mockuptarjeta](https://i.picasion.com/pic92/5c9126127b6348868c76336ef117925f.gif)|
+| Mockup| ![mockuptarjeta](https://i.picasion.com/pic92/646edf39a2b658cc20b4806e3cacb174.gif)|
 
 ## Flujo
 
